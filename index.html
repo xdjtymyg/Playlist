@@ -1319,7 +1319,7 @@ function panel(id, title, sub, body){
 function plEditor(pl, pi){
   const open = openPls.has(pl.id);
   return `<div class="pl-edit" data-open="${open ? 1 : 0}" data-plbox="${esc(pl.id)}">
-    <div class="pe-hd" data-action="toggle-pl" data-id="${esc(pl.id)}">
+    <div class="pe-hd" data-action="toggle-pl" data-pl="${esc(pl.id)}" data-id="${esc(pl.id)}">
       <span class="nm">${pad(pi + 1)} · ${esc(pl.name || "未命名")}</span>
       <span class="ct">${(pl.tracks || []).length} 首</span>
       <span style="color:var(--muted);font-size:12px">${open ? "收起" : "编辑"}</span>
