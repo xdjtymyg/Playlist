@@ -1,0 +1,267 @@
+{
+  "site": {
+    "title": "妃妃的歌单",
+    "nickname": "KilnoKilno",
+    "kicker": "A PERSONAL PLAYLIST ARCHIVE",
+    "tagline": "如果一直与你同行 那我这片天一直放晴",
+    "motto": "明明是我更可爱吧 你不许和她说话了",
+    "theme": "noir",
+    "hero": "",
+    "avatar": "",
+    "bg": "",
+    "bgDim": 66,
+    "particles": "snow",
+    "intro": {
+      "on": true,
+      "word": "",
+      "sub": "",
+      "media": "",
+      "ms": 2600
+    },
+    "marquee": "明明是我更可爱吧 你不许和她说话了",
+    "gallery": [
+      {
+        "src": "",
+        "caption": "如果一直与你同行 那我这片天一直放晴"
+      },
+      {
+        "src": "",
+        "caption": "376 首歌，装在这一个下午里"
+      },
+      {
+        "src": "",
+        "caption": "音符散场时，歌还在"
+      }
+    ],
+    "footer": "音符散场时，歌还在。",
+    "updated": "2026-12-28"
+  },
+  "blocks": [],
+  "playlists": [
+    {
+      "id": "p1",
+      "name": "流行",
+      "nameEn": "POP",
+      "accent": "#e0a868",
+      "cover": "",
+      "desc": "循环最多的那一类。有旧歌，也有突然听见就走不动路的。",
+      "tracks": [
+        {
+          "title": "那些你很冒险的梦",
+          "artist": "林俊杰"
+        },
+        {
+          "title": "修炼爱情",
+          "artist": "林俊杰"
+        },
+        {
+          "title": "关键词",
+          "artist": "林俊杰"
+        },
+        {
+          "title": "不为谁而作的歌",
+          "artist": "林俊杰"
+        },
+        {
+          "title": "可惜没如果",
+          "artist": "林俊杰"
+        },
+        {
+          "title": "失落沙洲",
+          "artist": "徐佳莹"
+        },
+        {
+          "title": "寻人启事",
+          "artist": "徐佳莹"
+        },
+        {
+          "title": "言不由衷",
+          "artist": "徐佳莹"
+        },
+        {
+          "title": "漠河舞厅",
+          "artist": "柳爽"
+        },
+        {
+          "title": "我记得",
+          "artist": "赵雷"
+        },
+        {
+          "title": "海阔天空",
+          "artist": "Beyond"
+        },
+        {
+          "title": "晚风",
+          "artist": "陈婧霏",
+          "note": "深夜单曲循环的那一首。"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "name": "英文",
+      "nameEn": "ENGLISH",
+      "accent": "#7f9cf5",
+      "cover": "",
+      "desc": "听不懂词也能被击中的那种。适合走路、发呆、坐车靠窗。",
+      "tracks": [
+        {
+          "title": "Yellow",
+          "artist": "Coldplay"
+        },
+        {
+          "title": "Dreams",
+          "artist": "The Cranberries"
+        },
+        {
+          "title": "Space Song",
+          "artist": "Beach House"
+        },
+        {
+          "title": "Apocalypse",
+          "artist": "Cigarettes After Sex"
+        },
+        {
+          "title": "Sunday Morning",
+          "artist": "Maroon 5"
+        },
+        {
+          "title": "Fade Into You",
+          "artist": "Mazzy Star"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "name": "旋律",
+      "nameEn": "MELODY",
+      "accent": "#7ec9a8",
+      "cover": "",
+      "desc": "没有人声，所以情绪更干净。写东西和放空时放这个。",
+      "tracks": [
+        {
+          "title": "River Flows in You",
+          "artist": "Yiruma"
+        },
+        {
+          "title": "Kiss the Rain",
+          "artist": "Yiruma"
+        },
+        {
+          "title": "Nuvole Bianche",
+          "artist": "Ludovico Einaudi"
+        },
+        {
+          "title": "Merry Christmas Mr. Lawrence",
+          "artist": "坂本龍一"
+        },
+        {
+          "title": "The Truth That You Leave",
+          "artist": "Pianoboy"
+        },
+        {
+          "title": "Summer",
+          "artist": "久石让"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "name": "古风",
+      "nameEn": "GUOFENG",
+      "accent": "#d97a8c",
+      "cover": "",
+      "desc": "戏腔一起，天就凉了。喜欢那种句子写得像画的感觉。",
+      "tracks": [
+        {
+          "title": "牵丝戏",
+          "artist": "银临 / Aki阿杰"
+        },
+        {
+          "title": "锦鲤抄",
+          "artist": "银临"
+        },
+        {
+          "title": "赤伶",
+          "artist": "HITA"
+        },
+        {
+          "title": "棠梨煎雪",
+          "artist": "银临"
+        },
+        {
+          "title": "山有木兮",
+          "artist": "伦桑"
+        },
+        {
+          "title": "广寒宫",
+          "artist": "音阙诗听"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "name": "甜歌",
+      "nameEn": "SWEET",
+      "accent": "#b088e0",
+      "cover": "",
+      "desc": "心情很好、或者想让自己心情变好的时候。",
+      "tracks": [
+        {
+          "title": "小幸运",
+          "artist": "田馥甄"
+        },
+        {
+          "title": "告白气球",
+          "artist": "周杰伦"
+        },
+        {
+          "title": "有点甜",
+          "artist": "汪苏泷 / BY2"
+        },
+        {
+          "title": "私奔到月球",
+          "artist": "五月天 / 陈绮贞"
+        },
+        {
+          "title": "暖暖",
+          "artist": "梁静茹"
+        },
+        {
+          "title": "甜甜的",
+          "artist": "周杰伦"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "name": "K-POP",
+      "nameEn": "K-POP",
+      "accent": "#6fb7d9",
+      "cover": "",
+      "desc": "练舞、通勤、下楼拿快递都要有 BGM。",
+      "tracks": [
+        {
+          "title": "Hype Boy",
+          "artist": "NewJeans"
+        },
+        {
+          "title": "Ditto",
+          "artist": "NewJeans"
+        },
+        {
+          "title": "Super Shy",
+          "artist": "NewJeans"
+        },
+        {
+          "title": "LOVE DIVE",
+          "artist": "IVE"
+        },
+        {
+          "title": "Cupid",
+          "artist": "FIFTY FIFTY"
+        }
+      ]
+    }
+  ]
+}
