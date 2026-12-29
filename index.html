@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>讲的歌单</title>
-<meta name="description" content="一个私人歌单馆" />
+<title>妃妃的歌单</title>
+<meta name="description" content="一个私人歌单馆：流行、英文、旋律、古风、甜歌、K-POP。" />
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;900&family=Noto+Sans+SC:wght@300;400;500;700&family=Cormorant+Garamond:wght@300;400;600&display=swap" />
 <style>
 /* ================= 主题变量 ================= */
@@ -839,7 +839,7 @@ async function loadData(){
 function header(){
   const t = currentTheme();
   return `<header class="hd"><div class="hd-in">
-    <a class="brand" href="#/">${DATA.site.avatar
+    <a class="brand" href="#/" data-action="brandTap">${DATA.site.avatar
       ? `<img class="avatar" src="${esc(DATA.site.avatar)}" alt="" />`
       : `<span class="mark"></span>`}<span>${esc(DATA.site.nickname || DATA.site.title)}</span></a>
     <div class="spacer"></div>
@@ -855,7 +855,6 @@ function footer(){
   return `<footer class="foot"><div class="wrap foot-in">
     <div class="motto">${esc(DATA.site.motto || "")}</div>
     <div>© ${new Date().getFullYear()} ${esc(DATA.site.title)} · ${esc(DATA.site.footer || "")}</div>
-    <div><a href="#/studio">管理</a></div>
   </div></footer>`;
 }
 
@@ -1530,6 +1529,7 @@ async function ghPutBinary(path, bytes, message){
 }
 
 /* ================= 动作 ================= */
+let brandTaps = 0, brandTapTimer = null;
 document.addEventListener("click", async (e) => {
   const el = e.target.closest("[data-action]");
   const action = el && el.dataset.action;
@@ -1537,6 +1537,13 @@ document.addEventListener("click", async (e) => {
   const id = el.dataset.id, plId = el.dataset.pl;
 
   switch (action) {
+    case "brandTap": {
+      brandTaps++;
+      clearTimeout(brandTapTimer);
+      brandTapTimer = setTimeout(() => { brandTaps = 0; }, 1400);
+      if (brandTaps >= 3){ e.preventDefault(); brandTaps = 0; location.hash = "#/studio"; }
+      break;
+    }
     case "openSearch": e.preventDefault(); openSearch(); break;
     case "closeSearch": closeSearch(); break;
     case "goSearch": closeSearch(); break;
